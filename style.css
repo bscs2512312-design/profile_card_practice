@@ -1,0 +1,41 @@
+.profilecard{
+    display: flex;
+    
+    justify-content: center;
+    margin: 150px 0px 150px 500px;
+    
+    /* margin-left: 400px; */
+    border: 2px solid black;
+    border-radius: 14px;
+    background-color: wheat;
+    height: 70vh;
+    width: 30vw;
+}
+.content img{
+    border-radius: 250px; 
+    padding: 14px;
+    height: 32vh;
+    width: 14vw;
+   
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.icons img{
+    width: 30px;
+    height: 50px;
+   
+}
+.button{
+    display: flex;
+    justify-content: center;
+}
+.button button{
+    border-radius: 12px;
+    width: 10vw;
+    height: 5vh;
+    background-color: greenyellow;
+}
